@@ -1,4 +1,7 @@
 # LeetCode-Solutions
+
+My LeetCode solutions in Java, organised by topic below. Each numbered folder covers one problem.
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Math
