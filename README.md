@@ -131,6 +131,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0060-permutation-sequence](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
@@ -233,6 +234,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 ## Linked List
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0092-reverse-linked-list-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0092-reverse-linked-list-ii) |
 | [0206-reverse-linked-list](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
