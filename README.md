@@ -16,6 +16,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0672-bulb-switcher-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3875-construct-uniform-parity-array-i](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3894-traffic-signal-color](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -92,6 +93,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3842-toggle-light-bulbs](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3875-construct-uniform-parity-array-i](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Depth-First Search
 |  |
