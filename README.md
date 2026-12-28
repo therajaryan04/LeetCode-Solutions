@@ -33,6 +33,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0224-basic-calculator](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0224-basic-calculator) |
 | [0647-palindromic-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0748-shortest-completing-word](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0748-shortest-completing-word) |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3894-traffic-signal-color](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -228,6 +229,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0560-subarray-sum-equals-k](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0748-shortest-completing-word](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0748-shortest-completing-word) |
 | [0904-fruit-into-baskets](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3842-toggle-light-bulbs](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
@@ -246,6 +248,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0088-merge-sorted-array](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0658-find-k-closest-elements) |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3842-toggle-light-bulbs](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Algorithm X
@@ -316,4 +319,8 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Greedy
+|  |
+| ------- |
+| [1520-maximum-number-of-non-overlapping-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 <!---LeetCode Topics End-->
