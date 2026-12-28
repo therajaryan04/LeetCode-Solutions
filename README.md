@@ -37,6 +37,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0748-shortest-completing-word](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0748-shortest-completing-word) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3498-reverse-degree-of-a-string](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
@@ -301,6 +302,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 ## Simulation
 |  |
 | ------- |
+| [3498-reverse-degree-of-a-string](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String Matching
