@@ -50,6 +50,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Backtracking
 |  |
 | ------- |
@@ -94,6 +95,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [3411-maximum-subarray-with-equal-products](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -198,6 +200,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | ------- |
 | [0029-divide-two-integers](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0672-bulb-switcher-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Segment Tree
 |  |
 | ------- |
@@ -329,4 +332,16 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 |  |
 | ------- |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
