@@ -13,6 +13,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0029-divide-two-integers](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0029-divide-two-integers) |
 | [0060-permutation-sequence](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [0224-basic-calculator](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0224-basic-calculator) |
+| [0319-bulb-switcher](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -347,4 +348,8 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
