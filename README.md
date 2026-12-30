@@ -72,6 +72,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | ------- |
 | [0001-two-sum](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0027-remove-element) |
@@ -141,6 +142,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -345,6 +347,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Graph Theory
