@@ -30,6 +30,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0065-valid-number](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0132-palindrome-partitioning-ii) |
