@@ -52,6 +52,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0022-generate-parentheses](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0131-palindrome-partitioning](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0132-palindrome-partitioning-ii) |
 | [0647-palindromic-substrings](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0647-palindromic-substrings) |
@@ -90,6 +91,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 | [0046-permutations](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -365,6 +367,7 @@ My LeetCode solutions in Java, organised by topic below. Each numbered folder co
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/therajaryan04/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 ## Greedy
 |  |
 | ------- |
